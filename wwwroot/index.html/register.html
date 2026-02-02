@@ -1,0 +1,87 @@
+
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نام | طراحی مدرن</title>
+    <!-- فونت‌های محلی -->
+    <link rel="preload" href="./assets/fonts/vazirmatn/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/vazirmatn/Vazirmatn-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/vazirmatn/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- آیکون‌های محلی -->
+    <link rel="stylesheet" href="./assets/icons/css/all.min.css">
+    
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+<body class="register-body">
+
+<div class="register-container">
+    <div class="register-image-side">
+        <div class="register-image-content">
+            <img src="./assets/images/img22.png" alt="تصویر ثبت نام" class="register-floating">
+            <h3>به خانواده ما بپیوندید</h3>
+            <p>با ثبت نام از امکانات ویژه بهره‌مند شوید</p>
+        </div>
+    </div>
+    
+    <div class="register-form-side">
+        <div class="register-form-header">
+            <h2>ثبت نام کاربر جدید</h2>
+        </div>
+        
+        <form id="registerForm">
+            <div class="register-form-group">
+                <label for="userName">نام کاربری </label>
+                <input type="text" id="userName" class="register-form-control" placeholder="UserName" required>
+                <div class="register-error-message" id="userName-error">لطفاً نام کاربری خود را وارد کنید</div>
+            </div>
+            
+            <div class="register-form-group">
+                <label for="email">آدرس ایمیل</label>
+                <input type="email" id="email" class="register-form-control" placeholder="example@domain.com" required>
+                <div class="register-error-message" id="email-error">لطفاً یک ایمیل معتبر وارد کنید</div>
+            </div>
+            
+            <div class="register-form-group">
+                <label for="password">رمز عبور</label>
+                <div class="register-password-container">
+                    <input type="password" id="password" class="register-form-control" placeholder="••••••••" required>
+                    <button type="button" class="register-password-toggle" id="togglePassword">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="register-password-strength">
+                    <div class="register-strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="register-strength-text" id="strengthText">قدرت رمز عبور: ضعیف</div>
+            </div>
+            
+            <div class="register-terms-check">
+                <input type="checkbox" id="agreeTerms" required>
+                <label for="agreeTerms">با <a href="#">شرایط و قوانین</a> موافقم</label>
+            </div>
+            <div class="register-error-message" id="terms-error">لطفاً شرایط و قوانین را بپذیرید</div>
+            
+            <button type="submit" class="register-btn" id="submitBtn">
+                <span id="btnText">ثبت نام</span>
+            </button>
+            
+            <div class="register-success-message" id="successMessage">ثبت نام با موفقیت انجام شد!</div>
+            
+            <div class="register-login-link">
+                قبلا ثبت نام کرده‌اید؟ <a href="login.html">وارد شوید</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+
+<script src="./assets/js/js.js"></script>
+
+</body>
+</html>
